@@ -26,7 +26,12 @@ public class SongUtils {
     public static Song searchBySongTitle(Song [] songs, String songTitle){
         // todo: ADD searchBySongTitle() LOGIC
         // Should implement binary search
-        throw new UnsupportedOperationException("Not implemented yet");
+        int low=0,high=songs.length-1;
+        while(low<=high){int mid=(low+high)/2,
+                c=songs[mid].getTitle().compareToIgnoreCase(title);
+            if(c==0)return songs[mid];
+            if(c<0)low=mid+1;else high=mid-1;} return null;
+
     }
 
     public static Song findMostPopular(Song [] songs){
