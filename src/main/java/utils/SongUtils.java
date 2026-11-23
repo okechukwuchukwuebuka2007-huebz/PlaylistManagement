@@ -36,7 +36,7 @@ public class SongUtils {
 
     public static Song findMostPopular(Song [] songs){
         // todo: ADD findMostPopular() LOGIC
-        throw new UnsupportedOperationException("Not implemented yet");
+
     }
 
     public static void sortSongsBySongTitle(Song [] songs){
