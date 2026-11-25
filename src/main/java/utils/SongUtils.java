@@ -89,10 +89,25 @@ public class SongUtils {
             }
         }
     }
-    public static void sortSongsByNumTags(Song [] songs){
-        // todo: ADD sortSongsByNumTags() LOGIC
-        // Should implement selection sort
-        throw new UnsupportedOperationException("Not implemented yet");
+    /**
+     * Sorts songs by number of tags, from most to fewest, using selection sort.
+     *
+     * @param songs the songs to sort
+     */
+    public static void sortSongsByNumTags(Song[] songs) {
+        for (int i = 0; i < songs.length - 1; i++) {
+            int mostTagsIndex = i;
+
+            for (int j = i + 1; j < songs.length; j++) {
+                if (songs[j].getNumTags() > songs[mostTagsIndex].getNumTags()) {
+                    mostTagsIndex = j;
+                }
+            }
+
+            Song temp = songs[i];
+            songs[i] = songs[mostTagsIndex];
+            songs[mostTagsIndex] = temp;
+        }
     }
 
     /**

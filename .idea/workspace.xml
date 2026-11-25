@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="finding the song with the highest rating" />
+    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="Sorting the array in ascending aphabetical order">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/business/Song.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/business/Song.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/utils/SongUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/SongUtils.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -22,23 +26,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000013783307853" />
-      <entry key="S10" value="1.0051630350444096" />
-      <entry key="S30" value="2.398071698253289" />
-      <entry key="S60" value="6.771108064849267" />
-      <entry key="M2" value="12.7792306285855" />
-      <entry key="M5" value="20.19328654291497" />
-      <entry key="M10" value="26.226200049730497" />
-      <entry key="M15" value="29.74146342301323" />
-      <entry key="M30" value="34.72791445265741" />
-      <entry key="H1" value="38.011696551946834" />
-      <entry key="H2" value="39.9077242498934" />
-      <entry key="H4" value="40.9279456364139" />
-      <entry key="D1" value="41.817600665103946" />
-      <entry key="W1" value="41.973850097857635" />
+      <entry key="MS100" value="1.0009367816532149" />
+      <entry key="MS500" value="1.2667552398253334" />
+      <entry key="S2" value="2.680073972882239" />
+      <entry key="S5" value="5.334958757909948" />
+      <entry key="S10" value="7.8847928715731745" />
+      <entry key="S30" value="10.866315890348282" />
+      <entry key="S60" value="11.89355757961277" />
+      <entry key="M2" value="13.22193744971546" />
+      <entry key="M5" value="19.448853893497528" />
+      <entry key="M10" value="27.97226120710303" />
+      <entry key="M15" value="33.496465354208084" />
+      <entry key="M30" value="41.84563456730871" />
+      <entry key="H1" value="47.647198958105335" />
+      <entry key="H2" value="51.10164548624978" />
+      <entry key="H4" value="52.9913456589667" />
+      <entry key="D1" value="54.65659975778809" />
+      <entry key="W1" value="54.950726685011766" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -60,23 +64,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.4312458755720735E-4" />
-      <entry key="MS500" value="0.21345442859781125" />
-      <entry key="S2" value="0.6797141209533694" />
-      <entry key="S5" value="0.85690211298277" />
-      <entry key="S10" value="0.9308452972907248" />
-      <entry key="S30" value="2.3720167540887473" />
-      <entry key="S60" value="6.756994718626523" />
-      <entry key="M2" value="12.771465867622476" />
-      <entry key="M5" value="20.189829028913262" />
-      <entry key="M10" value="26.22431869526054" />
-      <entry key="M15" value="29.740147786809327" />
-      <entry key="M30" value="34.727212299343705" />
-      <entry key="H1" value="38.01133070262384" />
-      <entry key="H2" value="39.90753703648152" />
-      <entry key="H4" value="40.92785087272055" />
-      <entry key="D1" value="41.81758470272733" />
-      <entry key="W1" value="41.973847813288685" />
+      <entry key="MS100" value="0.9339378629532962" />
+      <entry key="MS500" value="1.2509816401403864" />
+      <entry key="S2" value="2.671630029868208" />
+      <entry key="S5" value="5.327660320042236" />
+      <entry key="S10" value="7.879255744937709" />
+      <entry key="S30" value="10.86373916835021" />
+      <entry key="S60" value="11.892091240354874" />
+      <entry key="M2" value="13.220708963066121" />
+      <entry key="M5" value="19.44740510813493" />
+      <entry key="M10" value="27.97102521637704" />
+      <entry key="M15" value="33.49545258182162" />
+      <entry key="M30" value="41.84499909632815" />
+      <entry key="H1" value="47.64683953779124" />
+      <entry key="H2" value="51.10145380823832" />
+      <entry key="H4" value="52.991246604646705" />
+      <entry key="D1" value="54.656582781598814" />
+      <entry key="W1" value="54.950724248122064" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -130,6 +134,7 @@
     <MESSAGE value="Search by method for linear search of songs" />
     <MESSAGE value="Search by song Title using Binary Search" />
     <MESSAGE value="finding the song with the highest rating" />
-    <option name="LAST_COMMIT_MESSAGE" value="finding the song with the highest rating" />
+    <MESSAGE value="Sorting the array in ascending aphabetical order" />
+    <option name="LAST_COMMIT_MESSAGE" value="Sorting the array in ascending aphabetical order" />
   </component>
 </project>
