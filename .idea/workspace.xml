@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="finding the song with the highest rating">
+      <change beforePath="$PROJECT_DIR$/src/main/java/utils/SongUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/SongUtils.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--tags" />
+        <option name="title" value="All" />
+      </GitPushTagMode>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000013783307853" />
+      <entry key="S10" value="1.0051630350444096" />
+      <entry key="S30" value="2.398071698253289" />
+      <entry key="S60" value="6.771108064849267" />
+      <entry key="M2" value="12.7792306285855" />
+      <entry key="M5" value="20.19328654291497" />
+      <entry key="M10" value="26.226200049730497" />
+      <entry key="M15" value="29.74146342301323" />
+      <entry key="M30" value="34.72791445265741" />
+      <entry key="H1" value="38.011696551946834" />
+      <entry key="H2" value="39.9077242498934" />
+      <entry key="H4" value="40.9279456364139" />
+      <entry key="D1" value="41.817600665103946" />
+      <entry key="W1" value="41.973850097857635" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.4312458755720735E-4" />
+      <entry key="MS500" value="0.21345442859781125" />
+      <entry key="S2" value="0.6797141209533694" />
+      <entry key="S5" value="0.85690211298277" />
+      <entry key="S10" value="0.9308452972907248" />
+      <entry key="S30" value="2.3720167540887473" />
+      <entry key="S60" value="6.756994718626523" />
+      <entry key="M2" value="12.771465867622476" />
+      <entry key="M5" value="20.189829028913262" />
+      <entry key="M10" value="26.22431869526054" />
+      <entry key="M15" value="29.740147786809327" />
+      <entry key="M30" value="34.727212299343705" />
+      <entry key="H1" value="38.01133070262384" />
+      <entry key="H2" value="39.90753703648152" />
+      <entry key="H4" value="40.92785087272055" />
+      <entry key="D1" value="41.81758470272733" />
+      <entry key="W1" value="41.973847813288685" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MW08Ozp5LJNpBO8RuHC1aiwFTL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/USER/Downloads/PlaylistManagement CA7 Starter 2026/PlaylistManagement",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.editor"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="" />
+      <created>1795450859543</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795450859543</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Search by Tag method for linear search of songs" />
+    <MESSAGE value="Search by method for linear search of songs" />
+    <MESSAGE value="Search by song Title using Binary Search" />
+    <MESSAGE value="finding the song with the highest rating" />
+    <option name="LAST_COMMIT_MESSAGE" value="finding the song with the highest rating" />
+  </component>
+</project>

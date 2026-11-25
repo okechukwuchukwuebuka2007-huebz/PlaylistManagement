@@ -23,15 +23,32 @@ public class SongUtils {
      * Binary-searches a song array already sorted by title (case-insensitive).
      * Returns the matching Song, or null if not found.
      */
-    public static Song searchBySongTitle(Song [] songs, String songTitle){
-        // todo: ADD searchBySongTitle() LOGIC
-        // Should implement binary search
-        int low=0,high=songs.length-1;
-        while(low<=high){int mid=(low+high)/2,
-                c=songs[mid].getTitle().compareToIgnoreCase(title);
-            if(c==0)return songs[mid];
-            if(c<0)low=mid+1;else high=mid-1;} return null;
+    /**
+     * Binary-searches songs sorted by title, ignoring case.
+     *
+     * @param songs songs sorted by title
+     * @param songTitle title to search for
+     * @return the matching song, or {@code null} if not found
+     */
+    public static Song searchBySongTitle(Song[] songs, String songTitle) {
+        int low = 0;
+        int high = songs.length - 1;
 
+        while (low <= high) {
+            int mid = (low + high) / 2;
+            int comparison =
+                    songs[mid].getTitle().compareToIgnoreCase(songTitle);
+
+            if (comparison == 0) {
+                return songs[mid];
+            } else if (comparison < 0) {
+                low = mid + 1;
+            } else {
+                high = mid - 1;
+            }
+        }
+
+        return null;
     }
     /**
      * Finds the song with the highest rating.
