@@ -69,6 +69,15 @@ public class PlaylistApplication {
                     break;
                 case "8":
                     // Student A: find and display the most popular song.
+
+                    Song popularSong = SongUtils.findMostPopular(songs);
+
+                    if (popularSong == null) {
+                        System.out.println("There are no songs.");
+                    } else {
+                        System.out.println("Most popular song:");
+                        System.out.println(popularSong.format());
+                    }
                     break;
                 case "9":
                     // Student B: supply candidate tags and find the most common tag.
