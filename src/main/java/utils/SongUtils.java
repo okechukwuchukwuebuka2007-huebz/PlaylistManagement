@@ -71,12 +71,24 @@ public class SongUtils {
         return best;
     }
 
-    public static void sortSongsBySongTitle(Song [] songs){
-        // todo: ADD sortSongsBySongTitle() LOGIC
-        // Should implement for-loop based bubble sort
-        throw new UnsupportedOperationException("Not implemented yet");
+    /**
+     * Sorts the songs in ascending alphabetical order by title,
+     * ignoring case, using bubble sort.
+     *
+     * @param songs the songs to sort
+     */
+    public static void sortSongsBySongTitle(Song[] songs) {
+        for (int end = songs.length - 1; end > 0; end--) {
+            for (int i = 0; i < end; i++) {
+                if (songs[i].getTitle()
+                        .compareToIgnoreCase(songs[i + 1].getTitle()) > 0) {
+                    Song temp = songs[i];
+                    songs[i] = songs[i + 1];
+                    songs[i + 1] = temp;
+                }
+            }
+        }
     }
-
     public static void sortSongsByNumTags(Song [] songs){
         // todo: ADD sortSongsByNumTags() LOGIC
         // Should implement selection sort
