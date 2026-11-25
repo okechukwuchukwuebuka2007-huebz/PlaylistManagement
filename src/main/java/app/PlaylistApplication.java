@@ -27,11 +27,13 @@ public class PlaylistApplication {
                 case "1":
                     // Student A: display all songs using Song.format().
                     break;
+
                 case "2":
                     // Student B: sort by song title and display the playlist.
                     break;
                 case "3":
                     // Student B: sort by number of tags and display the playlist.
+
                     break;
                 case "4":
                     // Student A: search for songs with a specified tag and display matches.
@@ -60,7 +62,22 @@ public class PlaylistApplication {
         }
         input.close();
     }
+    /**
+     * Displays each song using its format method.
+     *
+     * @param songs the songs to display
+     */
+    private static void displaySongs(Song[] songs) {
+        if (songs.length == 0) {
+            System.out.println("No songs found.");
+            return;
+        }
 
+        for (Song song : songs) {
+            System.out.println(song.format());
+            System.out.println();
+        }
+    }
     /** Displays the playlist menu. */
     private static void displayMenu() {
         System.out.println("\nPlaylist Management");

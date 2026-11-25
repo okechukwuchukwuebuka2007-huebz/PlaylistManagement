@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="Sorting songs by tags from smallest to bigger##">
+    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="finding the tag with the highest number of songs">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/utils/SongUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/utils/SongUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/app/PlaylistApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/app/PlaylistApplication.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,23 +25,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000831332008" />
-      <entry key="MS500" value="1.0383667809283117" />
-      <entry key="S2" value="1.46813473476168" />
-      <entry key="S5" value="2.4694678605701386" />
-      <entry key="S10" value="4.8147107481649" />
-      <entry key="S30" value="10.130269134755778" />
-      <entry key="S60" value="12.69903933529316" />
-      <entry key="M2" value="15.047605076674431" />
-      <entry key="M5" value="21.714889173638912" />
-      <entry key="M10" value="31.746005059181797" />
-      <entry key="M15" value="38.94773548410299" />
-      <entry key="M30" value="50.699079559289395" />
-      <entry key="H1" value="59.40394094285456" />
-      <entry key="H2" value="64.77705778793651" />
-      <entry key="H4" value="67.77301547755971" />
-      <entry key="D1" value="70.44526505919129" />
-      <entry key="W1" value="70.92032642168674" />
+      <entry key="MS100" value="1.0022283988387566" />
+      <entry key="MS500" value="1.3661830089108162" />
+      <entry key="S2" value="3.4308967883869745" />
+      <entry key="S5" value="6.722054060576771" />
+      <entry key="S10" value="9.565170528762842" />
+      <entry key="S30" value="12.756421304387535" />
+      <entry key="S60" value="13.811060601219378" />
+      <entry key="M2" value="14.387575078471121" />
+      <entry key="M5" value="14.875834928258847" />
+      <entry key="M10" value="17.28603296405838" />
+      <entry key="M15" value="21.901992492748562" />
+      <entry key="M30" value="36.429768889139346" />
+      <entry key="H1" value="53.637847564234086" />
+      <entry key="H2" value="67.24572460536467" />
+      <entry key="H4" value="75.86641983318195" />
+      <entry key="D1" value="84.19468186934596" />
+      <entry key="W1" value="85.73908603208001" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -63,23 +63,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.907519230762133" />
-      <entry key="MS500" value="1.018408337399458" />
-      <entry key="S2" value="1.4610603344944821" />
-      <entry key="S5" value="2.464949958168982" />
-      <entry key="S10" value="4.810522585874274" />
-      <entry key="S30" value="10.127416850212985" />
-      <entry key="S60" value="12.697262149000327" />
-      <entry key="M2" value="15.04653481729271" />
-      <entry key="M5" value="21.713982247837944" />
-      <entry key="M10" value="31.745074754127746" />
-      <entry key="M15" value="38.94688764165404" />
-      <entry key="M30" value="50.69847693757069" />
-      <entry key="H1" value="59.4035760334471" />
-      <entry key="H2" value="64.77685616534005" />
-      <entry key="H4" value="67.77290938966733" />
-      <entry key="D1" value="70.44524659971563" />
-      <entry key="W1" value="70.92032376494059" />
+      <entry key="MS100" value="0.9482101335410489" />
+      <entry key="MS500" value="1.3524195388463782" />
+      <entry key="S2" value="3.4219726198980887" />
+      <entry key="S5" value="6.714355907447922" />
+      <entry key="S10" value="9.559467012683847" />
+      <entry key="S30" value="12.753819346354103" />
+      <entry key="S60" value="13.809643525240109" />
+      <entry key="M2" value="14.386834793855487" />
+      <entry key="M5" value="14.875525585426304" />
+      <entry key="M10" value="17.285808874684868" />
+      <entry key="M15" value="21.901737833994176" />
+      <entry key="M30" value="36.429462223665894" />
+      <entry key="H1" value="53.63758432677215" />
+      <entry key="H2" value="67.24554906399874" />
+      <entry key="H4" value="75.86631810052968" />
+      <entry key="D1" value="84.19466266239054" />
+      <entry key="W1" value="85.73908322854571" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -91,23 +91,23 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/USER/Downloads/PlaylistManagement CA7 Starter 2026/PlaylistManagement",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.editor"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/USER/Downloads/PlaylistManagement CA7 Starter 2026/PlaylistManagement&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.editor&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -135,6 +135,7 @@
     <MESSAGE value="finding the song with the highest rating" />
     <MESSAGE value="Sorting the array in ascending aphabetical order" />
     <MESSAGE value="Sorting songs by tags from smallest to bigger##" />
-    <option name="LAST_COMMIT_MESSAGE" value="Sorting songs by tags from smallest to bigger##" />
+    <MESSAGE value="finding the tag with the highest number of songs" />
+    <option name="LAST_COMMIT_MESSAGE" value="finding the tag with the highest number of songs" />
   </component>
 </project>
