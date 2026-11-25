@@ -33,10 +33,25 @@ public class SongUtils {
             if(c<0)low=mid+1;else high=mid-1;} return null;
 
     }
-
+    /**
+     * Finds the song with the highest rating.
+     * If multiple songs share the highest rating, returns the first one.
+     *
+     * @param songs the songs to search
+     * @return the highest-rated song, or {@code null} if the array is empty
+     */
     public static Song findMostPopular(Song [] songs){
-        // todo: ADD findMostPopular() LOGIC
+        if (songs.length == 0) {
+            return null;
+        }
 
+        Song best = songs[0];
+        for (Song song : songs) {
+            if (song.getRating() > best.getRating()) {
+                best = song;
+            }
+        }
+        return best;
     }
 
     public static void sortSongsBySongTitle(Song [] songs){
