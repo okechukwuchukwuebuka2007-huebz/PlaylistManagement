@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="finding the tag with the highest number of songs">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="created a method to display songs using itsn format method">
       <change beforePath="$PROJECT_DIR$/src/main/java/app/PlaylistApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/app/PlaylistApplication.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -136,6 +135,7 @@
     <MESSAGE value="Sorting the array in ascending aphabetical order" />
     <MESSAGE value="Sorting songs by tags from smallest to bigger##" />
     <MESSAGE value="finding the tag with the highest number of songs" />
-    <option name="LAST_COMMIT_MESSAGE" value="finding the tag with the highest number of songs" />
+    <MESSAGE value="created a method to display songs using itsn format method" />
+    <option name="LAST_COMMIT_MESSAGE" value="created a method to display songs using itsn format method" />
   </component>
 </project>

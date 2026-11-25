@@ -26,6 +26,7 @@ public class PlaylistApplication {
             switch (choice) {
                 case "1":
                     // Student A: display all songs using Song.format().
+                    displaySongs(songs);
                     break;
 
                 case "2":
