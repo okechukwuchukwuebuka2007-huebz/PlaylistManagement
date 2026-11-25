@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="created a method to display songs using itsn format method">
+    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="Searching for songs with a specified tag and display said matches">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/app/PlaylistApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/app/PlaylistApplication.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -24,23 +25,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0022283988387566" />
-      <entry key="MS500" value="1.3661830089108162" />
-      <entry key="S2" value="3.4308967883869745" />
-      <entry key="S5" value="6.722054060576771" />
-      <entry key="S10" value="9.565170528762842" />
-      <entry key="S30" value="12.756421304387535" />
-      <entry key="S60" value="13.811060601219378" />
-      <entry key="M2" value="14.387575078471121" />
-      <entry key="M5" value="14.875834928258847" />
-      <entry key="M10" value="17.28603296405838" />
-      <entry key="M15" value="21.901992492748562" />
-      <entry key="M30" value="36.429768889139346" />
-      <entry key="H1" value="53.637847564234086" />
-      <entry key="H2" value="67.24572460536467" />
-      <entry key="H4" value="75.86641983318195" />
-      <entry key="D1" value="84.19468186934596" />
-      <entry key="W1" value="85.73908603208001" />
+      <entry key="MS100" value="1.005058614539355" />
+      <entry key="MS500" value="1.4806996499924119" />
+      <entry key="S2" value="3.2409508472793895" />
+      <entry key="S5" value="5.058289276820666" />
+      <entry key="S10" value="7.364218521476718" />
+      <entry key="S30" value="12.741218540236845" />
+      <entry key="S60" value="16.861230191317432" />
+      <entry key="M2" value="24.254374048226204" />
+      <entry key="M5" value="38.51645921387322" />
+      <entry key="M10" value="49.25124821662332" />
+      <entry key="M15" value="56.85122774070184" />
+      <entry key="M30" value="74.66167208476772" />
+      <entry key="H1" value="94.46714861418816" />
+      <entry key="H2" value="110.15080757895359" />
+      <entry key="H4" value="120.15690024257219" />
+      <entry key="D1" value="129.88357886200413" />
+      <entry key="W1" value="131.6939477233091" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -62,23 +63,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9482101335410489" />
-      <entry key="MS500" value="1.3524195388463782" />
-      <entry key="S2" value="3.4219726198980887" />
-      <entry key="S5" value="6.714355907447922" />
-      <entry key="S10" value="9.559467012683847" />
-      <entry key="S30" value="12.753819346354103" />
-      <entry key="S60" value="13.809643525240109" />
-      <entry key="M2" value="14.386834793855487" />
-      <entry key="M5" value="14.875525585426304" />
-      <entry key="M10" value="17.285808874684868" />
-      <entry key="M15" value="21.901737833994176" />
-      <entry key="M30" value="36.429462223665894" />
-      <entry key="H1" value="53.63758432677215" />
-      <entry key="H2" value="67.24554906399874" />
-      <entry key="H4" value="75.86631810052968" />
-      <entry key="D1" value="84.19466266239054" />
-      <entry key="W1" value="85.73908322854571" />
+      <entry key="MS100" value="0.9507448982826817" />
+      <entry key="MS500" value="1.4621700363052668" />
+      <entry key="S2" value="3.227939709659822" />
+      <entry key="S5" value="5.04933914507184" />
+      <entry key="S10" value="7.357527451853973" />
+      <entry key="S30" value="12.737320961390607" />
+      <entry key="S60" value="16.85861129465714" />
+      <entry key="M2" value="24.252395536992942" />
+      <entry key="M5" value="38.51512336326868" />
+      <entry key="M10" value="49.25035645744127" />
+      <entry key="M15" value="56.85049852613644" />
+      <entry key="M30" value="74.661114268111" />
+      <entry key="H1" value="94.46675131740923" />
+      <entry key="H2" value="110.15056051736399" />
+      <entry key="H4" value="120.15676108018961" />
+      <entry key="D1" value="129.88355312018322" />
+      <entry key="W1" value="131.69394397796142" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -136,6 +137,8 @@
     <MESSAGE value="Sorting songs by tags from smallest to bigger##" />
     <MESSAGE value="finding the tag with the highest number of songs" />
     <MESSAGE value="created a method to display songs using itsn format method" />
-    <option name="LAST_COMMIT_MESSAGE" value="created a method to display songs using itsn format method" />
+    <MESSAGE value="displaying all songs using Song.format()" />
+    <MESSAGE value="Searching for songs with a specified tag and display said matches" />
+    <option name="LAST_COMMIT_MESSAGE" value="Searching for songs with a specified tag and display said matches" />
   </component>
 </project>
