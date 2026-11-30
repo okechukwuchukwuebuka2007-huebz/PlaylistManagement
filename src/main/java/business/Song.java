@@ -135,12 +135,23 @@ public class Song {
 
 
     public boolean removeTag(String tag){
+       int index = -1;
 
-
-
-
-
-        throw new UnsupportedOperationException("Not implemented yet");
+       for (int i = 0; i < tagCount; i++){
+           if (tags[i].equalsIgnoreCase(tag)){
+               index = i;
+               break;
+           }
+       }
+      if (index == -1){
+          return false;
+      }
+for (int i = index; i < tagCount - 1; i++){
+    tags[i] = tags[i + 1];
+}
+tags[tagCount - 1] = null;
+tagCount--;
+return true;
     }
 
     public boolean containsTag(String tag){

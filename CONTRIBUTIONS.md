@@ -1,10 +1,10 @@
 # CA7 — Joint contribution declaration
 
-**Student A (name / student number):**
+**Student A (name / student number):**Okechukwu Chukwuebuka 
 
 **Student B (name / student number):**
 
-**Git repository:**
+**Git repository:**okechukwuchukwuebuka2007-huebz/PlaylistManagement
 
 The primary responsibilities for Student A and Student B are set out in the CA7 brief. Record the work actually completed, including shared work, assistance and any changes in task allocation.
 
@@ -14,9 +14,9 @@ The primary responsibilities for Student A and Student B are set out in the CA7 
 | Other tasks and shared work | | |
 | Assistance provided or received | | |
 | Relevant Git commit references | | |
-| Agreed overall contribution | ___ % | ___ % |
+| Agreed overall contribution | __ % | __ % |
 
-**Total agreed contribution:** ______ % (must be 100%).
+**Total agreed contribution:** _70/30_____ % (must be 100%).
 
 We have reviewed this declaration together and agree that it fairly reflects the work undertaken. These percentages support the lecturer's assessment and do not automatically determine individual marks.
 
