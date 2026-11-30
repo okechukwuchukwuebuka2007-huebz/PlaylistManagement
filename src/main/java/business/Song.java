@@ -69,8 +69,7 @@ public class Song {
     }
 
     public int getNumTags() {
-        int numTags = 0;
-        return numTags;
+        return tagCount;
     }
 
     // You may not add the setTags method

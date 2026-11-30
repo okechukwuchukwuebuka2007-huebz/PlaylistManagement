@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="Selecting a song and adding a tag">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/business/Song.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/business/Song.java" afterDir="false" />
-    </list>
+    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="Working on the method add tag creating , initializing and returning numtags" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -175,6 +172,7 @@
     <MESSAGE value="displaying all songs using Song.format()" />
     <MESSAGE value="Searching for songs with a specified tag and display said matches" />
     <MESSAGE value="Selecting a song and adding a tag" />
-    <option name="LAST_COMMIT_MESSAGE" value="Selecting a song and adding a tag" />
+    <MESSAGE value="Working on the method add tag creating , initializing and returning numtags" />
+    <option name="LAST_COMMIT_MESSAGE" value="Working on the method add tag creating , initializing and returning numtags" />
   </component>
 </project>
