@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="Selecting a song and adding a tag">
-      <change beforePath="$PROJECT_DIR$/src/main/java/app/PlaylistApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/app/PlaylistApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/business/Song.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/business/Song.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,25 +23,37 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;okechukwuchukwuebuka2007-huebz&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/okechukwuchukwuebuka2007-huebz/PlaylistManagement.git&quot;,
+    &quot;accountId&quot;: &quot;26db1d2f-7744-4cb3-9377-7da95519717c&quot;
+  }
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0792756912789867" />
-      <entry key="MS500" value="2.036829519530712" />
-      <entry key="S2" value="4.278850437997603" />
-      <entry key="S5" value="6.1916525860011475" />
-      <entry key="S10" value="7.341917032819676" />
-      <entry key="S30" value="8.375301830882062" />
-      <entry key="S60" value="8.72733882022801" />
-      <entry key="M2" value="10.15662315855498" />
-      <entry key="M5" value="20.957513839085678" />
-      <entry key="M10" value="36.484600374518934" />
-      <entry key="M15" value="47.54381288793986" />
-      <entry key="M30" value="70.48251603633186" />
-      <entry key="H1" value="94.72723934749422" />
-      <entry key="H2" value="113.93231949397926" />
-      <entry key="H4" value="126.27626173164973" />
-      <entry key="D1" value="138.35937039894876" />
-      <entry key="W1" value="140.6178859060863" />
+      <entry key="MS100" value="1.6372803871809793" />
+      <entry key="MS500" value="2.016973301340685" />
+      <entry key="S2" value="4.122013423828765" />
+      <entry key="S5" value="7.4103163340526015" />
+      <entry key="S10" value="11.028082148376887" />
+      <entry key="S30" value="15.999936416489268" />
+      <entry key="S60" value="17.874927402189865" />
+      <entry key="M2" value="20.09356340096796" />
+      <entry key="M5" value="31.198608492982952" />
+      <entry key="M10" value="46.86716739899991" />
+      <entry key="M15" value="58.01919822618786" />
+      <entry key="M30" value="81.10313086085257" />
+      <entry key="H1" value="105.4757035686715" />
+      <entry key="H2" value="124.7820570205207" />
+      <entry key="H4" value="137.1932578741744" />
+      <entry key="D1" value="149.34425193076132" />
+      <entry key="W1" value="151.6156918243598" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -62,23 +75,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9872871957945939" />
-      <entry key="MS500" value="2.0025717817850652" />
-      <entry key="S2" value="4.258591493023928" />
-      <entry key="S5" value="6.17836742945858" />
-      <entry key="S10" value="7.33354044439128" />
-      <entry key="S30" value="8.371965715405686" />
-      <entry key="S60" value="8.725581747562106" />
-      <entry key="M2" value="10.155619302825617" />
-      <entry key="M5" value="20.95673306248748" />
-      <entry key="M10" value="36.48391934865397" />
-      <entry key="M15" value="47.54319615962293" />
-      <entry key="M30" value="70.48199547441688" />
-      <entry key="H1" value="94.72684819566675" />
-      <entry key="H2" value="113.93206883021789" />
-      <entry key="H4" value="126.27611825201049" />
-      <entry key="D1" value="138.35934348543614" />
-      <entry key="W1" value="140.61788198067555" />
+      <entry key="MS100" value="1.2443778273543018" />
+      <entry key="MS500" value="1.9207735344612438" />
+      <entry key="S2" value="4.084146192318354" />
+      <entry key="S5" value="7.385456428663477" />
+      <entry key="S10" value="11.010506266854732" />
+      <entry key="S30" value="15.991734609526267" />
+      <entry key="S60" value="17.870386586952165" />
+      <entry key="M2" value="20.091073517048347" />
+      <entry key="M5" value="31.197216357820977" />
+      <entry key="M10" value="46.86617741251017" />
+      <entry key="M15" value="58.01837447424592" />
+      <entry key="M30" value="81.10250609804221" />
+      <entry key="H1" value="105.47525993686898" />
+      <entry key="H2" value="124.78177992537195" />
+      <entry key="H4" value="137.19310110745806" />
+      <entry key="D1" value="149.34422278992767" />
+      <entry key="W1" value="151.61568758040107" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -126,6 +139,29 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Search by Tag method for linear search of songs" />

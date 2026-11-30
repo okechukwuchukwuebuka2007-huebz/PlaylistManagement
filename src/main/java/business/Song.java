@@ -42,6 +42,8 @@ public class Song {
         return album;
     }
 
+
+
     public void setAlbum(String album) {
         this.album = album;
     }
@@ -67,6 +69,7 @@ public class Song {
     }
 
     public int getNumTags() {
+        int numTags = 0;
         return numTags;
     }
 
@@ -106,19 +109,33 @@ public class Song {
                 '}';
     }
 
-    public boolean addTag(String tag){
-        // todo: ADD addTag() LOGIC
-        // Should implement APPROPRIATE insert action
-        // Question to ask yourself: Which is more appropriate here - overwrite or shift?
-        // Reminder: Do not allow duplicate tags to be added!
-        // Reminder: Make sure you insert in SORTED ORDER!
-        throw new UnsupportedOperationException("Not implemented yet");
+
+    public boolean addTag(String tag) {
+        if (containsTag(tag)) {
+            return false; // duplicate
+        }
+
+        int insertPos = 0;
+
+        while (insertPos < tagCount &&
+                tags[insertPos].compareToIgnoreCase(tag) < 0) {
+            insertPos++;
+        }
+
+        // Shift elements right
+        for (int i = tagCount; i > insertPos; i--) {
+            tags[i] = tags[i - 1];
+        }
+
+        tags[insertPos] = tag;
+        tagCount++;
+
+        return true;
     }
 
+
+
     public boolean removeTag(String tag){
-        // todo: ADD removeTag() LOGIC
-        // Should implement APPROPRIATE delete action
-        // Question to ask yourself: Which is more appropriate here - overwrite or shift?
         throw new UnsupportedOperationException("Not implemented yet");
     }
 
