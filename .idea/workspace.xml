@@ -4,13 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="Working on the method add tag creating , initializing and returning numtags" />
+    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="Worked in the getting numtags method and returned tagcount" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="Chukwuebuka &lt;okechukwuchukwuebuka2007@gmail.com&gt;" />
+      </list>
+    </option>
     <option name="PUSH_AUTO_UPDATE" value="true" />
     <option name="PUSH_TAGS">
       <GitPushTagMode>
@@ -173,6 +178,7 @@
     <MESSAGE value="Searching for songs with a specified tag and display said matches" />
     <MESSAGE value="Selecting a song and adding a tag" />
     <MESSAGE value="Working on the method add tag creating , initializing and returning numtags" />
-    <option name="LAST_COMMIT_MESSAGE" value="Working on the method add tag creating , initializing and returning numtags" />
+    <MESSAGE value="Worked in the getting numtags method and returned tagcount" />
+    <option name="LAST_COMMIT_MESSAGE" value="Worked in the getting numtags method and returned tagcount" />
   </component>
 </project>
