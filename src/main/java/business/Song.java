@@ -148,13 +148,18 @@ public class Song {
         return true;
     }
     /**
+     * Removes a tag from the collection if it exists.
      *
+     * <p>The search for the tag is case-insensitive. When a matching tag
+     * is found, all subsequent elements are shifted one position to the
+     * left to fill the gap, and the last array position is set to
+     * {@code null}. The total number of tags is then decreased by one.</p>
      *
-     *
-     *
-     *
-     *
+     * @param tag the tag to remove
+     * @return {@code true} if the tag was found and removed;
+     *         {@code false} if the tag does not exist in the collection
      */
+
 
 
     public boolean removeTag(String tag){

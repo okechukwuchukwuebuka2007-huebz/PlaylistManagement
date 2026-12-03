@@ -30,6 +30,7 @@ public class PlaylistApplication {
                     break;
 
                 case "2":
+                    System.out.println("next");
                     // Student B: sort by song title and display the playlist.
                     break;
                 case "3":
@@ -65,6 +66,7 @@ public class PlaylistApplication {
                     }
                     break;
                 case "7":
+                    System.out.println("next");
                     // Student B: select a song and remove a tag.
                     break;
                 case "8":
