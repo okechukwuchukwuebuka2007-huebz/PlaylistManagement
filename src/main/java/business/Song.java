@@ -107,11 +107,27 @@ public class Song {
                 ", tagCount=" + tagCount +
                 '}';
     }
+    /**
+     *Adds a tag to the collection while maintaining alphabetical order
+     * (case-insensitive). If the tag already exists in the collection,
+     * the tag is not added.
+     *
+     * <p>The new tag is inserted at the appropriate position to keep the
+     * tags array sorted in ascending alphabetical order. Existing elements
+     * are shifted to the right as needed.</p>
+     *
+     * @param tag the tag to add
+     * @return {@code true} if the tag was successfully added;
+     *         {@code false} if the tag already exists in the collection
+     */
+
+
+
 
 
     public boolean addTag(String tag) {
         if (containsTag(tag)) {
-            return false; // duplicate
+            return false;
         }
 
         int insertPos = 0;
@@ -131,7 +147,14 @@ public class Song {
 
         return true;
     }
-
+    /**
+     *
+     *
+     *
+     *
+     *
+     *
+     */
 
 
     public boolean removeTag(String tag){
@@ -153,13 +176,27 @@ tags[tagCount - 1] = null;
 tagCount--;
 return true;
     }
-
+    /**
+     *
+     *
+     *
+     *
+     *
+     *
+     */
     public boolean containsTag(String tag){
         // todo: ADD containsTag() LOGIC
         // Should implement binary search
         throw new UnsupportedOperationException("Not implemented yet");
     }
-
+    /**
+     *
+     *
+     *
+     *
+     *
+     *
+     */
     public String format(){
         // todo: ADD format() LOGIC
         throw new UnsupportedOperationException("Not implemented yet");
