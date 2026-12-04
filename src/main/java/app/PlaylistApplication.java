@@ -9,7 +9,7 @@ import java.util.Scanner;
  * Playlist management console application.
  * Complete the menu actions to meet the requirements in the CA7 brief.
  */
-public class PlaylistApplication {
+public class  PlaylistApplication {
     /**
      * Reads the supplied song file and runs the playlist menu.
      *
