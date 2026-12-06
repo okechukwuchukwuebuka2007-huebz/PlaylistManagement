@@ -66,8 +66,27 @@ public class  PlaylistApplication {
                     }
                     break;
                 case "7":
-                    System.out.println("next");
-                    // Student B: select a song and remove a tag.
+                    // Student B: Search for a song by title and remove a specified tag if it exists.
+                    System.out.print("Enter the song title: ");
+                    String titleToEdit2 = input.nextLine();
+
+                    SongUtils.sortSongsBySongTitle(songs);
+                    Song songToEdit2 =
+                            SongUtils.searchBySongTitle(songs, titleToEdit2);
+
+                    if (songToEdit2 == null) {
+                        System.out.println("Song not found.");
+                    } else {
+                        System.out.print("Enter the tag to remove: ");
+                        String tagToRemove = input.nextLine();
+
+                        if (songToEdit2.removeTag(tagToRemove)) {
+                            System.out.println("Tag removed.");
+                            System.out.println(songToEdit2.format());
+                        } else {
+                            System.out.println("Tag not found.");
+                        }
+                    }
                     break;
                 case "8":
                     // Student A: find and display the most popular song.
@@ -82,7 +101,18 @@ public class  PlaylistApplication {
                     }
                     break;
                 case "9":
-                    // Student B: supply candidate tags and find the most common tag.
+                    // Find the candidate tag that appears in the most songs
+                    System.out.print("Enter candidate tags separated by commas: ");
+                    String[] candidateTags = input.nextLine().split(",");
+
+                    String mostCommonTag =
+                            SongUtils.findMostCommonTag(songs, candidateTags);
+
+                    if (mostCommonTag == null) {
+                        System.out.println("No matching tags found.");
+                    } else {
+                        System.out.println("Most common tag: " + mostCommonTag);
+                    }
                     break;
                 case "0":
                     running = false;

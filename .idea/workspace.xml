@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="Working on javaDocs for removeTag">
+    <list default="true" id="86e71280-98b9-4e36-8661-408713b55e67" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -13,132 +14,66 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
-    <option name="PREVIOUS_COMMIT_AUTHORS">
-      <list>
-        <option value="Chukwuebuka &lt;okechukwuchukwuebuka2007@gmail.com&gt;" />
-      </list>
-    </option>
-    <option name="PUSH_AUTO_UPDATE" value="true" />
-    <option name="PUSH_TAGS">
-      <GitPushTagMode>
-        <option name="argument" value="--tags" />
-        <option name="title" value="All" />
-      </GitPushTagMode>
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
     &quot;state&quot;: &quot;OPEN&quot;,
-    &quot;assignee&quot;: &quot;okechukwuchukwuebuka2007-huebz&quot;
+    &quot;assignee&quot;: &quot;DKIT2025&quot;
   }
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/okechukwuchukwuebuka2007-huebz/PlaylistManagement.git&quot;,
-    &quot;accountId&quot;: &quot;26db1d2f-7744-4cb3-9377-7da95519717c&quot;
+    &quot;accountId&quot;: &quot;c3163f98-2227-45ff-a1ef-db31e38a6c67&quot;
   }
 }</component>
-  <component name="NextEditCompletionFeaturesState">
-    <decayedCancelled>
-      <entry key="MS100" value="1.0000998415598825" />
-      <entry key="MS500" value="1.158439065254303" />
-      <entry key="S2" value="1.6309073223456751" />
-      <entry key="S5" value="1.8317373936689385" />
-      <entry key="S10" value="1.9119963781007787" />
-      <entry key="S30" value="1.9697602643675372" />
-      <entry key="S60" value="1.9851851934058693" />
-      <entry key="M2" value="2.077547034478342" />
-      <entry key="M5" value="5.74084512881385" />
-      <entry key="M10" value="16.956109900134294" />
-      <entry key="M15" value="26.22606286500241" />
-      <entry key="M30" value="46.37184132147428" />
-      <entry key="H1" value="83.08951215173556" />
-      <entry key="H2" value="136.57315707566445" />
-      <entry key="H4" value="187.15131211819636" />
-      <entry key="D1" value="251.69302251957376" />
-      <entry key="W1" value="265.58881228698766" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.0963645427993791E-122" />
-      <entry key="S5" value="1.6443035434162822E-49" />
-      <entry key="S10" value="4.055001286579675E-25" />
-      <entry key="S30" value="7.4016804599563526E-9" />
-      <entry key="S60" value="8.603301959106374E-5" />
-      <entry key="M2" value="0.009275398621680022" />
-      <entry key="M5" value="0.1537917723188794" />
-      <entry key="M10" value="0.3924319128447959" />
-      <entry key="M15" value="0.5417742899204847" />
-      <entry key="M30" value="0.8661304922709241" />
-      <entry key="H1" value="1.4899169345630536" />
-      <entry key="H2" value="2.304455551253437" />
-      <entry key="H4" value="2.996063266387182" />
-      <entry key="D1" value="3.8054455319727523" />
-      <entry key="W1" value="3.971452645631777" />
-    </decayedSelected>
-    <decayedShown>
-      <entry key="MS100" value="0.9795167381767539" />
-      <entry key="MS500" value="1.1531943997825653" />
-      <entry key="S2" value="1.6287758095252227" />
-      <entry key="S5" value="1.8307452751599815" />
-      <entry key="S10" value="1.9114724364715163" />
-      <entry key="S30" value="1.9695789336608336" />
-      <entry key="S60" value="1.985172680188246" />
-      <entry key="M2" value="2.086231167823139" />
-      <entry key="M5" value="5.885412759925834" />
-      <entry key="M10" value="17.329506527802348" />
-      <entry key="M15" value="26.747139767295884" />
-      <entry key="M30" value="47.22077297933923" />
-      <entry key="H1" value="84.56794912589578" />
-      <entry key="H2" value="138.87076914895067" />
-      <entry key="H4" value="190.14358013058913" />
-      <entry key="D1" value="255.49777036224327" />
-      <entry key="W1" value="269.56016344295864" />
-    </decayedShown>
-  </component>
   <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 1,
+  &quot;associatedIndex&quot;: 6,
   &quot;fromUser&quot;: false
 }</component>
-  <component name="ProjectId" id="3MW08Ozp5LJNpBO8RuHC1aiwFTL" />
+  <component name="ProjectId" id="3N6KHifFuF6UESs7MeDBV8aa6Gw" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Application.PlaylistApplication.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/USER/Downloads/PlaylistManagement CA7 Starter 2026/PlaylistManagement",
+    "last_opened_file_path": "C:/Users/ledle/IdeaProjects/PlaylistManagement",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.editor"
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
       </set>
     </attachedChunks>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="f1d8b9e5-7812-4939-9341-71422324ae3a" name="Changes" comment="" />
-      <created>1795450859543</created>
+      <changelist id="86e71280-98b9-4e36-8661-408713b55e67" name="Changes" comment="" />
+      <created>1796561991443</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1795450859543</updated>
+      <updated>1796561991443</updated>
     </task>
     <servers />
   </component>
@@ -167,24 +102,5 @@
         </entry>
       </map>
     </option>
-  </component>
-  <component name="VcsManagerConfiguration">
-    <MESSAGE value="Search by Tag method for linear search of songs" />
-    <MESSAGE value="Search by method for linear search of songs" />
-    <MESSAGE value="Search by song Title using Binary Search" />
-    <MESSAGE value="finding the song with the highest rating" />
-    <MESSAGE value="Sorting the array in ascending aphabetical order" />
-    <MESSAGE value="Sorting songs by tags from smallest to bigger##" />
-    <MESSAGE value="finding the tag with the highest number of songs" />
-    <MESSAGE value="created a method to display songs using itsn format method" />
-    <MESSAGE value="displaying all songs using Song.format()" />
-    <MESSAGE value="Searching for songs with a specified tag and display said matches" />
-    <MESSAGE value="Selecting a song and adding a tag" />
-    <MESSAGE value="Working on the method add tag creating , initializing and returning numtags" />
-    <MESSAGE value="Worked in the getting numtags method and returned tagcount" />
-    <MESSAGE value="Worked in the getting RemoveTag" />
-    <MESSAGE value="Working on javaDocs for AddTag" />
-    <MESSAGE value="Working on javaDocs for removeTag" />
-    <option name="LAST_COMMIT_MESSAGE" value="Working on javaDocs for removeTag" />
   </component>
 </project>
