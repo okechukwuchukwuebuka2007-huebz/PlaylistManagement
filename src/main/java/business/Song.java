@@ -192,7 +192,24 @@ return true;
     public boolean containsTag(String tag){
         // todo: ADD containsTag() LOGIC
         // Should implement binary search
-        throw new UnsupportedOperationException("Not implemented yet");
+        int low = 0;
+        int high = tagCount - 1;
+
+        while (low <= high) {
+            int mid = (low + high) / 2;
+
+            int result = tags[mid].compareToIgnoreCase(tag);
+
+            if (result == 0) {
+                return true;
+            } else if (result < 0) {
+                low = mid + 1;
+            } else {
+                high = mid - 1;
+            }
+        }
+
+        return false;
     }
     /**
      *
@@ -204,6 +221,11 @@ return true;
      */
     public String format(){
         // todo: ADD format() LOGIC
-        throw new UnsupportedOperationException("Not implemented yet");
+        return "Title: " + title +
+                "\nArtist: " + artist +
+                "\nAlbum: " + album +
+                "\nRating: " + rating +
+                "\nGenre: " + genre +
+                "\nTags: " + Arrays.toString(tags);
     }
 }
