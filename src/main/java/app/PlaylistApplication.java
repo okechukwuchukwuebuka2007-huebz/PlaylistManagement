@@ -30,22 +30,38 @@ public class  PlaylistApplication {
                     break;
 
                 case "2":
-                    System.out.println("next");
-                    // Student B: sort by song title and display the playlist.
+                    // Sort songs alphabetically by title and display them
+                    SongUtils.sortSongsBySongTitle(songs);
+                    displaySongs(songs);
                     break;
                 case "3":
-                    // Student B: sort by number of tags and display the playlist.
-
+                    // Sort songs by number of tags and display them
+                    SongUtils.sortSongsByNumTags(songs);
+                    displaySongs(songs);
                     break;
+
+
                 case "4":
                     // Student A: search for songs with a specified tag and display matches.
                     System.out.print("Enter a tag: ");
                     Song[] matches = SongUtils.searchByTag(songs, input.nextLine());
                     displaySongs(matches);
 
-                    break;
                 case "5":
-                    // Student B: sort by title before searching for a song by title.
+                    // Sort songs by title and search for a specific song
+                    System.out.print("Enter the song title: ");
+                    String titleToSearch = input.nextLine();
+
+                    SongUtils.sortSongsBySongTitle(songs);
+
+                    Song foundSong =
+                            SongUtils.searchBySongTitle(songs, titleToSearch);
+
+                    if (foundSong == null) {
+                        System.out.println("Song not found.");
+                    } else {
+                        System.out.println(foundSong.format());
+                    }
                     break;
                 case "6":
                     // Student A: select a song and add a tag.
